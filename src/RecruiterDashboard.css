@@ -1,0 +1,83 @@
+.recruiter-dashboard {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .dashboard-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c3e50;
+    position: relative;top:105px;
+  }
+  
+  .application-list {
+    background: #f9f9f9;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 jobs per row */
+    gap: 20px;
+    padding: 20px;
+    margin-top: 120px;
+  }
+  
+  .application-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+    display: flex;
+    flex-direction: column;  /* Makes content align vertically */
+    justify-content: space-between; /* Ensures button stays at bottom */
+    min-height: 350px;  /* Ensures equal card height */
+};
+  
+  
+  .application-card h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #333;
+  }
+  
+  .application-card p {
+    margin: 5px 0;
+    color: #555;
+  }
+  
+  .hire-button {
+    background: #28a745;
+    color: white;
+    padding: 8px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  .hire-button:hover {
+    background: #218838;
+  }
+  
+  .error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  .hire-button.selected {
+    background-color: #4caf50;
+    color: white;
+    cursor: default;
+    border: none;
+  }
+  
+  .hire-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
