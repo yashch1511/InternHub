@@ -4,13 +4,13 @@ import { getFirestore } from 'firebase/firestore';
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDSsuYoDZxdgTGhEoeIxIMznSM2IZMul6E",
-  authDomain: "internhub-188fb.firebaseapp.com",
-  projectId: "internhub-188fb",
-  storageBucket: "internhub-188fb.firebasestorage.app",
-  messagingSenderId: "96285016856",
-  appId: "1:96285016856:web:b088c548831a7b2174946d",
-  measurementId: "G-2Z5GESPQS8"
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_FIREBASE_APP_ID,
+  measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID
 };
 
 const app = initializeApp(firebaseConfig);
